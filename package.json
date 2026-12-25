@@ -1,0 +1,44 @@
+{
+  "name": "opencode-profile-switcher",
+  "version": "1.0.0",
+  "description": "Isolated OpenCode V2 profiles with an in-TUI /profile switcher, for Windows PowerShell and Linux/WSL bash or zsh.",
+  "type": "module",
+  "exports": {
+    "./tui": "./tui.ts"
+  },
+  "files": [
+    "tui.ts",
+    "scripts",
+    "assets",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "opencode-v2",
+    "profiles",
+    "profile-switcher",
+    "tui",
+    "windows",
+    "powershell",
+    "linux",
+    "wsl",
+    "bash",
+    "zsh"
+  ],
+  "license": "MIT",
+  "author": "ImFiru",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ImFiru/opencode-profile-switcher.git"
+  },
+  "homepage": "https://github.com/ImFiru/opencode-profile-switcher#readme",
+  "bugs": {
+    "url": "https://github.com/ImFiru/opencode-profile-switcher/issues"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.0.0"
+  }
+}
